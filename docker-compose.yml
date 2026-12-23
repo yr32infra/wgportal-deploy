@@ -1,7 +1,7 @@
 version: '3.9'
 services:
   wgportal:
-    image: wgportal/wg-portal:master@sha256:8e27850ae8e397d60c524a493d554104144c0c2156d92c485053bd8ca8d34427
+    image: wgportal/wg-portal:master@sha256:01c1e17841fdfa5a451e30dca2c4997547099b8e55f375b881fd190f2191cd0d
     hostname: wgportal
     container_name: wgportal__wgportal
     restart: unless-stopped
